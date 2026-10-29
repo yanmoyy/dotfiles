@@ -162,3 +162,6 @@ if [ -f "$HOME/google-cloud-sdk/completion.zsh.inc" ]; then . "$HOME/google-clou
 IGNOREEOF=10   # Shell only exists after the 10th consecutive Ctrl-d
 
 set -o ignoreeof  # Same as setting IGNOREEOF=10
+
+export PATH="/opt/homebrew/opt/llvm/bin:$PATH"
+export PATH="$HOME/src/Odin:$PATH"
