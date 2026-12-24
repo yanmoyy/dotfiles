@@ -11,10 +11,10 @@
 	autoSetupRemote = true
 [credential "https://github.com"]
 	helper = 
-	helper = !/home/linuxbrew/.linuxbrew/bin/gh auth git-credential
+	helper = !/opt/homebrew/bin/gh auth git-credential
 [credential "https://gist.github.com"]
 	helper = 
-	helper = !/home/linuxbrew/.linuxbrew/bin/gh auth git-credential
+	helper = !/opt/homebrew/bin/gh auth git-credential
 [filter "lfs"]
 	required = true
 	clean = git-lfs clean -- %f
