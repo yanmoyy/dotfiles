@@ -10,7 +10,7 @@
                             "to": [{ "key_code": "left_control" }]
                         },
                         {
-                            "from": { "key_code": "right_command" },
+                            "from": { "key_code": "right_alt" },
                             "to": [{ "key_code": "f18" }]
                         }
                     ]
