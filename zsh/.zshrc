@@ -165,3 +165,4 @@ set -o ignoreeof  # Same as setting IGNOREEOF=10
 
 export PATH="/opt/homebrew/opt/llvm/bin:$PATH"
 export PATH="$HOME/src/Odin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
